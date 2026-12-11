@@ -1,5 +1,7 @@
 # B01 — C03 BU RINI DAN BUKU UTANG
-## Action & Movement Sheet v1
+## Action & Movement Sheet v1.1
+
+**Revisi v1.1:** HANYA timing dialog yang diubah (visual dan anotasi tidak berubah — gambar tetap v1): dialog Bu Rini kini 3,5–5,9 dtk dengan tempo natural (sebelumnya 4,0–5,5 dtk, terlalu singkat), dialog Pak Darma kini 6,8–9,7 dtk dengan tempo lelah dan natural (sebelumnya 7,0–9,0 dtk, terlalu singkat); masing-masing diakhiri jeda tahan reaksi sebentar sebelum cut. Kualitas voice acting tidak dikorbankan demi timing yang padat.
 
 **Klip:** B01-C03 — Bu Rini dan Buku Utang
 **Durasi:** 10 detik (0–10 dtk)
@@ -44,15 +46,15 @@
 
 | Waktu | Gerakan |
 |---|---|
-| 3,0–4,0 dtk | Bu Rini mengangkat sedikit buku utang dengan kedua tangan di depan tubuh, untuk menunjukkan catatannya. Buku tetap SATU — tidak berpindah tangan, tidak berlipat ganda, tidak hilang. Pak Darma sedikit memutar kepala ke arah Bu Rini. Kipas bambu tetap di tangan kanan Pak Darma, diam di posisi rendah — tidak ada gerakan kipasan selama dialog. |
-| 4,0–5,5 dtk | Dialog Bu Rini: "Mas, uang belanja besok bagaimana? Utang kita juga sudah jatuh tempo." — suara pelan, khawatir, tidak menyalahkan suaminya. Bu Rini tetap berdiri menghadap Pak Darma; buku tetap dipegang kedua tangan. |
-| 5,5–6,0 dtk | Pak Darma terdiam dan mendengarkan. Tidak membantah, tidak menggeleng. Keduanya tetap di posisi masing-masing. |
+| 3,0–3,5 dtk | Bu Rini mengangkat sedikit buku utang dengan kedua tangan di depan tubuh, untuk menunjukkan catatannya. Buku tetap SATU — tidak berpindah tangan, tidak berlipat ganda, tidak hilang. Pak Darma mulai sedikit memutar kepala ke arah Bu Rini. Kipas bambu tetap di tangan kanan Pak Darma, diam di posisi rendah — tidak ada gerakan kipasan selama dialog. |
+| 3,5–5,9 dtk | Dialog Bu Rini dengan tempo natural (tidak dikebut): "Mas, uang belanja besok bagaimana? Utang kita juga sudah jatuh tempo." — suara pelan, khawatir, tidak menyalahkan suaminya. Bu Rini tetap berdiri menghadap Pak Darma; buku tetap dipegang kedua tangan. |
+| 5,9–6,0 dtk | Kalimat selesai. Reaksi ditahan sebentar sebelum cut: Bu Rini tetap menatap Pak Darma, Pak Darma terdiam mendengarkan, tidak membantah. |
 
 **Arah pandang:** Bu Rini mengarah ke Pak Darma sepanjang beat; Pak Darma mengarah ke Bu Rini.
 
 **Ekspresi:** Bu Rini khawatir dan lembut, ada rasa takut memikirkan hari esok. Pak Darma terdiam, mendengarkan.
 
-**Audio / SFX (sinkron):** Bunyi halaman buku sedikit bergerak saat buku diangkat; bara arang; angin malam sangat tipis. Dialog Bu Rini masuk di ~4,0 dtk.
+**Audio / SFX (sinkron):** Bunyi halaman buku sedikit bergerak saat buku diangkat; bara arang; angin malam sangat tipis. Dialog Bu Rini masuk di ~3,5 dtk, dengan tempo natural sampai ~5,9 dtk.
 
 **Transisi ke B03:** Cut langsung pada 6,0 dtk.
 
@@ -68,15 +70,15 @@
 
 | Waktu | Gerakan |
 |---|---|
-| 6,0–7,0 dtk | Push-in mulai. Pak Darma menoleh penuh ke arah Bu Rini. Bahu sedikit turun. Tangan yang memegang kipas bambu berada lebih rendah (kipas tetap di tangan, tidak dilepas, tidak dikibaskan). Bu Rini tetap diam sambil memegang buku. |
-| 7,0–9,0 dtk | Dialog Pak Darma: "Aku sudah mencoba semuanya, Rin. Tapi kenapa warung kita tetap saja sepi?" — bagian "Rin" diucapkan lebih lembut; bagian akhir terdengar seperti pertanyaan yang benar-benar tidak terjawab. Push-in berlanjut. |
-| 9,0–10,0 dtk | Push-in selesai di posisi akhir. Pak Darma menahan ekspresi sedihnya. Bu Rini tetap diam di foreground kanan. Tidak ada gerakan tubuh tambahan. |
+| 6,0–6,8 dtk | Push-in mulai. Pak Darma menoleh penuh ke arah Bu Rini. Bahu sedikit turun. Tangan yang memegang kipas bambu berada lebih rendah (kipas tetap di tangan, tidak dilepas, tidak dikibaskan). Bu Rini tetap diam sambil memegang buku. |
+| 6,8–9,7 dtk | Dialog Pak Darma dengan tempo lelah dan natural (tidak dikebut): "Aku sudah mencoba semuanya, Rin. Tapi kenapa warung kita tetap saja sepi?" — bagian "Rin" diucapkan lebih lembut; bagian akhir terdengar seperti pertanyaan yang benar-benar tidak terjawab. Push-in berlanjut. |
+| 9,7–10,0 dtk | Dialog selesai. Ekspresi sedih ditahan sebentar; musik minor kembali rendah; lalu cut. Bu Rini tetap diam di foreground kanan. Tidak ada gerakan tubuh tambahan. |
 
 **Arah pandang:** Pak Darma mengarah ke Bu Rini sepanjang beat; Bu Rini mengarah ke Pak Darma.
 
 **Ekspresi:** Sedih, frustrasi, tidak berdaya — tapi masih menyayangi Bu Rini. Jangan membuatnya menangis berlebihan.
 
-**Audio / SFX (sinkron):** Suara malam; bara arang. Musik minor sedikit menguat pada akhir kalimat Pak Darma, lalu kembali rendah. Dialog Pak Darma masuk di ~7,0 dtk.
+**Audio / SFX (sinkron):** Suara malam; bara arang. Musik minor sedikit menguat pada akhir kalimat Pak Darma, lalu kembali rendah. Dialog Pak Darma masuk di ~6,8 dtk, dengan tempo lelah dan natural sampai ~9,7 dtk.
 
 **Transisi ke C04:** Cut langsung pada 10,0 dtk. Klip C03 berakhir; C04 membuka dengan sosok Ki Sasmita di kejauhan jalan.
 
