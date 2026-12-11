@@ -10,7 +10,7 @@
 **Acuan LOCK:** B01 Scene Design Sheet C04 v1.2 (LOCK) · A&M C04 v1.1 (LOCK, 11 Des ~14:17–14:18 WIB) + Supplement kuantifikasi (frame, kecepatan jalan, resep kamera — TIDAK mengubah v1.1) · Final Cinematic Images C04 (B01 v1.1 + B02 v1.3 + B03 v1.2, LOCK 3/3, 11 Des ~21:24 WIB)
 **Karakter:** Ki Sasmita (pria tua, kemeja hitam kerah biasa + celana hitam, tanpa kerudung/jubah, kepala bola putih polos tanpa rambut, tangan rileks di sisi tubuh), Pak Darma (kepala bola putih polos, kemeja krem lusuh, celemek cokelat, sarung gelap; kipas bambu bulat datar tetap di tangan kanannya), dan Bu Rini (blus hijau tua, rok panjang, rambut hitam sanggul; memegang SATU buku utang).
 **Dialog:** TIDAK ADA dialog di klip ini. **Video AI bisu; tidak ada TTS.** Audio hanya ambience + SFX + musik (lihat Audio Sheet).
-**Status:** v1.6 — MENUNGGU pemeriksaan ChatGPT sebelum render B01 v2. Jangan render sebelum sheet ini PASS. Revisi dari v1.5 (REVISE 11 Des ~22:01 WIB — satu koreksi teks, lihat Riwayat revisi di bawah).
+**Status:** v1.6 — PASS — BOLEH DIRENDER B01 v2 (verdict ChatGPT 11 Des ~22:04 WIB). Revisi dari v1.5 (REVISE 11 Des ~22:01 WIB — satu koreksi teks, lihat Riwayat revisi di bawah).
 
 **Riwayat revisi:**
 - v1 (11 Des ~21:27 WIB): sheet pertama. Verdict ChatGPT 11 Des ~21:29 WIB: **REVISE — JANGAN RENDER DULU** (struktur kuat, banyak bagian PASS; lima koreksi wajib masuk v1.1; FCI C04 tetap LOCK 3/3, A&M C04 v1.1 tetap LOCK).
