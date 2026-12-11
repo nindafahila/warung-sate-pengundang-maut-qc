@@ -1,5 +1,7 @@
 # B01 — C04 ORANG MISTERIUS DATANG
-## Action & Movement Sheet v1
+## Action & Movement Sheet v1.1
+
+**Revisi v1.1 (visual saja, timing tidak berubah):** panah gerak di kaki Ki pada B02 sudah mengarah ke KIRI (ke panggangan) sejak v1 — diverifikasi via crop-zoom; di v1.1 kepala panahnya diperbesar dan ditambah label 'KE PANGGANGAN' di atas panah agar arahnya terbaca tanpa ambigu. Panah kamera di atas panel tetap mengarah ke kanan (tracking backward, bukan arah jalan Ki). B01 dan B03 tidak berubah.
 
 **Klip:** B01-C04 — Orang Misterius Datang
 **Durasi:** 10 detik (0–10 dtk)
