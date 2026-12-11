@@ -89,3 +89,5 @@
 - Panggangan tetap di kiri depan; posisi dan bentuknya tidak berubah antar beat.
 - Tidak ada gerakan tubuh tambahan yang dikarang: tidak ada langkah, tidak ada putaran bahu, tidak ada gestur tangan baru di luar kipasan dan penurunan kipas yang sudah ditetapkan.
 - Dialog terbagi dua beat: "Sudah hampir tengah malam..." (B02) dan "...tapi satu orang pun belum datang." (B03) — satu kalimat utuh yang sama.
+
+**Catatan eksekusi (dari QC ChatGPT):** kalimat kedua ('...tapi satu orang pun belum datang.') harus tetap natural dan lelah — jangan dipaksakan bertempo cepat hanya agar selesai sebelum 9,5 dtk; beri jeda kecil sebelum 'belum datang', tapi selesaikan sebelum cut di 10,0 dtk.
