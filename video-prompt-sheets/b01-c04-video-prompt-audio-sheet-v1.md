@@ -1,0 +1,303 @@
+# B01 — C04 KI SASMITA DATANG
+## Video Prompt + Audio Sheet v1
+
+**Klip:** B01-C04 — Ki Sasmita Datang
+**Durasi:** 10 detik (0–10 dtk), 3 beat, pembagian 3+4+3
+**Starting image per beat (LOCK — Final Cinematic Images C04, LOCK 3/3, 11 Des ~21:24 WIB):**
+- B01 (0–3 dtk): `b01-c04-b01-final-cinematic-image-v1-1.jpg` (Wide Shot, Ki Sasmita sosok kecil tampak belakang di tengah jalan kampung, kemeja + celana hitam, kepala bola putih polos tanpa wajah terlihat dari belakang, satu kaki terangkat mid-stride, tinggi figur ≈13,3% tinggi frame; warung di background kanan; jalan kosong; cahaya oranye panggangan jauh di depan)
+- B02 (3–7 dtk): `b01-c04-b02-final-cinematic-image-v1-3.jpg` (Medium Long Shot, Ki menghadap kamera/warung, tinggi figur ≈47,9% tinggi frame, kaki menapak di tanah; panggangan foreground kiri dengan BARA REDUP — sudah dikoreksi dari api terbuka di v1.2; Pak Darma kiri di belakang panggangan, kipas rendah di tangan kanan; Bu Rini kanan-tengah memegang SATU buku utang hardcover cokelat TERTUTUP di kedua tangan) — **JANGAN pakai v1.2 sebagai starting image** (v1.2 berisi lidah api terbuka + buku spiral; v1.2 disimpan sebagai arsip historis saja)
+- B03 (7–10 dtk): `b01-c04-b03-final-cinematic-image-v1-2.jpg` (Medium Shot, Two/Three-Shot, Ki berdiri ~2 langkah dari Pak Darma berhadapan dengannya, tangan rileks di sisi tubuh; Pak Darma kiri dekat panggangan; Bu Rini kanan agak ke belakang memegang SATU buku TERBUKA di kedua tangan; busur kipas ≈30 px di tepi bawah frame; puncak bola Ki y=411, headroom 41,1%; puncak bola Pak Darma y=201, headroom 20,1%; ukuran file 1778×1000, rasio tetap 16:9)
+**Acuan LOCK:** B01 Scene Design Sheet C04 v1.2 (LOCK) · A&M C04 v1.1 (LOCK, 11 Des ~14:17–14:18 WIB) + Supplement kuantifikasi (frame, kecepatan jalan, resep kamera — TIDAK mengubah v1.1) · Final Cinematic Images C04 (B01 v1.1 + B02 v1.3 + B03 v1.2, LOCK 3/3, 11 Des ~21:24 WIB)
+**Karakter:** Ki Sasmita (pria tua, kemeja hitam kerah biasa + celana hitam, tanpa kerudung/jubah, kepala bola putih polos tanpa rambut, tangan rileks di sisi tubuh), Pak Darma (kepala bola putih polos, kemeja krem lusuh, celemek cokelat, sarung gelap; kipas bambu bulat datar tetap di tangan kanannya), dan Bu Rini (blus hijau tua, rok panjang, rambut hitam sanggul; memegang SATU buku utang).
+**Dialog:** TIDAK ADA dialog di klip ini. **Video AI bisu; tidak ada TTS.** Audio hanya ambience + SFX + musik (lihat Audio Sheet).
+**Status:** v1 — MENUNGGU pemeriksaan ChatGPT sebelum render. Jangan render sebelum sheet ini PASS.
+
+**Pelajaran C01 + C02 + C03 yang diterapkan di sheet ini (wajib dibaca sebelum render):**
+1. **Generator TIDAK bisa mengendalikan magnitudo zoom/push-in/pan/tracking secara presisi (terbukti C01-B02: prompt "~10%" menghasilkan ~2× di v1 dan ~50% di v2).** Karena itu, untuk B02 (tracking backward) dan B03 (push-in ~3%), sheet ini memakai **jalur deterministik sebagai rencana UTAMA (bukan fallback): generate dengan kamera STATIS, lalu tambahkan gerakan kamera di editor (ffmpeg) dengan angka yang persis.** B01 sepenuhnya statis (generasi + editor). Jangan mengandalkan generator untuk besaran gerakan kamera.
+2. **Starting image per beat = Final Cinematic Image beat itu sendiri (BUKAN frame terakhir beat sebelumnya).** C04 adalah pergantian shot (Wide Shot → Medium Long Shot → Medium Shot). Cut antar-beat adalah pergantian shot standar, jadi kontinuitas dijaga lewat keadaan karakter (posisi Ki, jarak ke panggangan, posisi buku, kipas di tangan kanan, ekspresi) yang cocok di kedua sisi cut, bukan lewat framing yang identik. **B02 v1.3 adalah starting image B02 — JANGAN pakai v1.2** (v1.2 berisi lidah api terbuka + buku spiral yang sudah dikoreksi di v1.3).
+3. **Mulut DIAM di semua beat (BERBEDA dengan C03).** Di C04 tidak ada dialog, jadi mulut ketiga karakter diam (garis sederhana) sepanjang klip — seperti C02. Jangan menganimasikan mulut berbicara. Ekspresi dibaca lewat mata titik + arah pandang + postur, bukan lewat gerakan mulut.
+4. **Asap + bara:** asap tipis hanya dari panggangan; bara berdenyut redup dan TIDAK membesar jadi nyala api (pelajaran C01 final v1 + FCI C04-B02 v1.2: lidah api oranye besar sempat lolos sampai LOCK — sudah diperbaiki dengan koreksi lokal deterministik di FCI v1.3; jangan ulangi di C04). **Larangan api terbuka dikunci di prompt semua beat.** Bila bara membesar saat generasi, perbaiki dengan koreksi lokal deterministik (ember recolor + masked merge frame awal), bukan dengan regenerate berulang.
+5. **Push-in / zoom-out editor dapat memotong properti kontinuitas di tepi frame (pelajaran C02-B03: pan 68px memotong kipas hampir habis, 35px aman; C03-B03: push-in 108% centered menghilangkan kipas).** Cek frame akhir gerakan kamera editor terhadap SEMUA properti LOCK (kipas, panggangan, buku, kepala), bukan hanya kepala/bahu. B03 memakai **bottom anchor** (bukan centered) supaya busur kipas ≈30 px di tepi bawah tetap terlihat; jangan melebihi 103%.
+6. **Audio bawaan generator selalu dibuang** (C01: B01 mean −43,1 dB, B02 mean −31,3 dB walau prompt minta silent). Semua audio (SFX, musik) dipasang saat assembly.
+7. **Bed ambience dibangun dari raw mix klip sebelumnya yang diperpanjang crossfade-loop, bukan stem mentah yang punya fade-in awal** (pelajaran C02: stem punya fade-in awal dan terbaca restart). Verifikasi level 100 ms pertama sama dengan bed C03 (lihat Audio Sheet).
+8. **True peak diverifikasi setelah mux AAC** (overshoot ~0,16–0,22 dB; target WAV ~−1,3 sampai −1,5 dBTP bila batas akhir −1 dBTP).
+9. **amix normalize=0 (pelajaran C03):** amix default `normalize=1` membagi mix jadi 2 sehingga raw mix jatuh ke −27,63 LUFS dan loudnorm terpaksa limiter berat; pakai `normalize=0` — raw mix C03 jadi −21,62 LUFS / TP −3,67 dB, profil yang sama persis dengan C02 (−21,76 / −3,00), tanpa clipping. Berlaku untuk semua mix bed + SFX/musik berikutnya.
+**Rencana generasi:** 3 generasi video terpisah (satu per beat), masing-masing sesuai durasi beat, 16:9, SILENT (tanpa audio — semua audio dipasang saat editing). **Semua beat digenerate dengan kamera STATIS** (gerakan kamera ditambahkan di editor — lihat per beat). Urutan render: sheet v1 lolos review ChatGPT (PASS — BOLEH DIRENDER) → render B01 (3 dtk) → QC B01 frame demi frame → render B02 (4 dtk, statis) → QC B02 → tambah tracking backward editor → QC ulang → render B03 (3 dtk, statis) → QC B03 → tambah push-in editor → QC ulang → gabungkan audio (SFX + musik, tanpa dialog) → QC final C04. Baru lanjut C05 setelah C04 lolos QC visual + audio (jangan lanjut hanya karena semua video berhasil dihasilkan). **Jangan render B02 sebelum B01 lolos QC frame demi frame. Jangan render apa pun sebelum limit video harian generator dipastikan sudah reset (limit habis 11 Des sore, error 429 video_daily_budget_exhausted ~17:44 WIB — jangan mengulang generate setelah 429).**
+**Aturan keras:** satu gerakan kamera per beat (di editor, bukan di generasi); B01 tanpa gerakan kamera sama sekali; jangan ubah komposisi, identitas, properti, atau blocking yang sudah LOCK; jangan tambahkan karakter, kendaraan, lampu baru, atau efek supernatural; jangan crossfade — semua transisi hard cut di editing. Ki Sasmita berjalan TERUS-MENERUS dari jalan ke depan panggangan — tanpa teleportasi. Pak Darma tetap berdiri di belakang panggangan selama seluruh klip — tidak berjalan, tidak berpindah tempat. Bu Rini hanya diam di sisi kanan Pak Darma; di B03 ia agak ke belakang, tidak mendekat ke Ki. Jalan kampung tetap kosong — tidak ada kendaraan, lampu terang, pelanggan, atau karakter baru. **Buku Bu Rini: TERTUTUP di B02, TERBUKA di B03** (sesuai FCI LOCK — perubahan terjadi di cut 7,0 dtk sebagai pergantian shot; lihat Kompromi/Pengungkapan no. 7).
+
+---
+
+## C04-B01 — SOSOK DI KEJAUHAN (0–3 detik)
+
+**Starting image:** `b01-c04-b01-final-cinematic-image-v1-1.jpg`
+**Kamera:** STATIS sepenuhnya 3 detik — tanpa pan, zoom, dolly, tilt, tracking, atau reframing, baik di generasi maupun di editor.
+**Komposisi (LOCK):** Wide Shot. Jalan kampung memenuhi sebagian besar frame; warung terlihat di background kanan; Ki Sasmita muncul dari bagian gelap jalan di kejauhan, tubuhnya kecil dibandingkan lingkungan (≈13,3% tinggi frame); wajah belum ditampilkan detail. Cahaya biru gelap mendominasi jalan; cahaya oranye panggangan terlihat jauh di depan.
+
+### Video prompt (image-to-video, bahasa Inggris) — GENERASI STATIS
+
+> Animate this exact starting image into a 3-second silent 16:9 cinematic 3D animation.
+>
+> CAMERA LOCK: The camera is completely static for the entire clip. Keep the exact same camera position, framing, perspective, and composition from the first frame to the last frame. No pan, no tilt, no zoom, no push-in, no tracking, no shake, and no drift. (There is no camera movement at all in this beat — not by the generator and not in the editor.)
+>
+> CHARACTERS:
+> • Ki Sasmita (old man, plain black shirt with a normal collar and black trousers, no hood, no robe, no cloak; plain white ball head with no hair, seen from behind as in the starting image — do not show his face in detail yet; do not add eyebrows, a nose, eyelashes, hair, or any extra facial details): he appears from the dark part of the village road in the distance, a small figure with a slight rim light so his body shape reads clearly. From 1.0 to 3.0 seconds of this clip he starts walking slowly from the road toward the warung — about 3 slow, regular steps at about 0.6 metres per second, covering about 1.2 metres in total, with both feet alternating on the ground, never floating or gliding. His movement is unhurried and calm. His hands stay relaxed at his sides; he makes no threatening gestures. His body faces straight ahead toward the warung. His expression is not the focus yet — a calm silhouette.
+> • Pak Darma and Bu Rini, if visible at the warung in the far background, stay completely still exactly as in the starting image. Do not add any other people on the road.
+>
+> ENVIRONMENTAL MOTION:
+> • Thin smoke rises continuously and slowly from the charcoal grill far ahead at the warung. The smoke must remain thin and must not become a dense plume.
+> • The grill far ahead contains only small, dim red-orange charcoal embers. The dim embers pulse extremely subtly. Do not generate visible flame tongues, fire jets, large glowing orange areas, flying sparks, or an expanding fire. The wooden rear panel behind the grill must remain dark brown throughout.
+> • The fog drifts extremely slowly. The moon stays fixed. All other lighting remains steady. Dark blue night light dominates the road; the orange grill light is visible far ahead.
+> • The warung in the background right, the road, the wooden wall, the empty signboard, and the closed door stay completely still.
+>
+> Everything else remains completely still and unchanged.
+>
+> No other people, customers, silhouettes, animals, vehicles, additional buildings, new lights, new objects, red eyes, or supernatural effects. Ki Sasmita must look like an ordinary old man, not a supernatural creature.
+>
+> Preserve the original composition and the exact placement of all existing objects. The dirt road in front of the warung stays EMPTY — no tables, benches, or stalls along the road.
+>
+> Silent video. No generated audio, dialogue, narration, text, subtitles, logos, or watermarks.
+
+### Gerakan per detik (acuan A&M v1.1 + Supplement)
+
+| Waktu | Gerakan |
+|---|---|
+| 0,00–1,00 dtk | Ki muncul dari bagian gelap jalan di kejauhan — sosok kecil dengan sedikit rim light agar bentuk tubuhnya terbaca. |
+| 1,00–2,00 dtk | Ki mulai berjalan perlahan dari jalan kampung menuju warung — satu langkah pelan dan teratur. Gerakan tidak tergesa-gesa. |
+| 2,00–3,00 dtk | Ki terus berjalan mendekat, masih jauh. Tidak ada karakter lain di jalan. |
+
+**Transisi:** hard cut pada 3,00 dtk ke B02 (pergantian shot ke Medium Long Shot; Ki mid-stride di jalan, kecil, ~15% tinggi frame → Ki di ~6 m dari panggangan, ~48% tinggi frame, berjalan ke kiri layar menuju panggangan; Pak Darma di belakang panggangan, kipas tangan kanan rendah; Bu Rini di kanan, satu buku di kedua tangan; tanpa perpindahan posisi saat cut).
+**Output B01:** video statis 3 detik, 1248×704, 24fps, video-only (audio bawaan generator dibuang). Tanpa gerakan kamera di editor.
+
+---
+
+## C04-B02 — KI SASMITA MENDEKAT (3–7 detik)
+
+**Starting image:** `b01-c04-b02-final-cinematic-image-v1-3.jpg` (**BUKAN v1.2** — v1.2 berisi lidah api terbuka + buku spiral; v1.2 disimpan sebagai arsip historis saja)
+**Kamera:** STATIS saat generasi. Tracking backward ditambahkan di EDITOR (lihat di bawah) — JANGAN minta tracking ke generator (pelajaran C01: generator tidak bisa mengendalikan besaran gerakan kamera).
+**Komposisi (LOCK):** Medium Long Shot. Ki Sasmita berjalan dari arah jalan menuju area depan warung; panggangan di foreground kiri; Pak Darma dan Bu Rini terlihat di area warung, memperhatikan kedatangannya; Ki tetap berjarak beberapa langkah dari panggangan.
+
+### Video prompt (image-to-video, bahasa Inggris) — GENERASI STATIS
+
+> Animate this exact starting image into a 4-second silent 16:9 cinematic 3D animation.
+>
+> CAMERA LOCK: The camera is completely static for the entire clip. Keep the exact same camera position, framing, perspective, and composition from the first frame to the last frame. No pan, no tilt, no zoom, no push-in, no tracking, no shake, and no drift. (The slow tracking backward for this beat will be added in the editor, not by the generator.)
+>
+> CHARACTERS:
+> • Ki Sasmita (old man, plain black shirt with a normal collar and black trousers, no hood, no robe, no cloak; plain white ball head with no hair; same two small black dot eyes and simple mouth as in the starting image; do not add eyebrows, a nose, eyelashes, hair, or any extra facial details): he walks continuously and slowly from the road toward the front of the warung, through the open front side — he does NOT pass through any table or bench. He takes about 6 slow, regular steps at about 0.9 metres per second, covering about 3.5 metres in total, with both feet alternating on the ground, never floating or gliding. His hands stay relaxed at his sides; he makes no threatening gestures. His expression is calm and cold, his gaze straight ahead toward the warung and Pak Darma — he does not smile broadly. The grill light begins to light the front of his black clothes; his white face becomes visible. The background road stays dark.
+> • Pak Darma (round white head, worn cream shirt, brown apron, dark sarong, standing behind the charcoal grill on the left; same two small black dot eyes and simple mouth as in the starting image; do not remove the eyes or mouth; do not add eyebrows, a nose, eyelashes, hair, or any extra facial details): he stays behind the grill and watches Ki approach. His expression is mildly surprised and growing curious. His right hand keeps holding the round flat bamboo fan LOW at his side — he does not lift, swing, or wave the fan; there is no fanning motion at all. His mouth stays still throughout the entire clip; he does not speak in this beat.
+> • Bu Rini (dark green blouse, long skirt; preserve her existing black hair bun exactly as shown in the starting image — do not add any extra hair, hairstyles, or hair accessories; same round white head, two small black dot eyes, simple mouth as in the starting image; do not add eyebrows, a nose, eyelashes, or any extra facial details): she stays at Pak Darma's right side, watching Ki approach. Her expression is wary and slightly tense. She holds exactly ONE closed brown hardcover debt book with BOTH hands the whole time. The book stays CLOSED; she does not open it or flip any page. Her mouth stays still throughout the entire clip; she does not speak in this beat.
+>
+> ENVIRONMENTAL MOTION:
+> • Thin smoke rises slowly from the charcoal grill at the lower left. The smoke must remain thin and must not become a dense plume.
+> • The grill contains only small, dim red-orange charcoal embers at the bottom. The dim embers pulse extremely subtly. **Do not generate visible flame tongues, fire jets, large glowing orange areas, flying sparks, or an expanding fire. The starting image shows dim embers only — keep it that way.** The wooden rear panel behind the grill must remain dark brown throughout.
+> • The fog drifts extremely slowly. The moon stays fixed. All other lighting remains steady.
+> • The cashier on the right, the tables and benches, the wooden wall, and the empty signboard stay completely still.
+>
+> No other people, customers, silhouettes, animals, vehicles, additional buildings, new lights, new objects, red eyes, or supernatural effects. No physical contact between any characters. Ki Sasmita must look like an ordinary old man, not a supernatural creature.
+>
+> Preserve the original composition and the exact placement of all existing objects. The fan must stay in Pak Darma's right hand in every frame. The book must stay closed in Bu Rini's hands in every frame.
+>
+> Silent video. No generated audio, dialogue, narration, text, subtitles, logos, or watermarks.
+
+### Tracking backward editor (deterministik, setelah generasi statis lolos QC)
+
+- **Metode:** tracking backward = kamera mundur perlahan selagi Ki berjalan maju, sehingga jarak Ki ke kamera tetap terjaga. Setara deterministik di editor: **zoom-OUT perlahan** (framing melebar sementara ukuran Ki relatif tetap). Tanpa pan, tanpa tilt — sesuai A&M v1.1 LOCK ("Tidak ada pan, tilt, atau push-in tambahan").
+- **Resep ffmpeg:** `zoompan=z='1.04-0.04*on/95':d=1:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=1248x704:fps=24` (96 frame 24fps, on=0..95, z=1,04→1,00, crop terpusat).
+- **Magnitudo:** mulai 104% → berakhir 100% selama 4 detik. Pelebaran total 4% — sangat pelan, kecepatan konstan.
+- **Cek margin (terukur pada starting image):** pada 104%, crop memotong 2% per sisi (≈25 px lebar, ≈14 px tinggi pada 1248×704). Puncak bola Pak Darma di 38,7% tinggi frame — headroom aman. Kipas di tengah frame — aman. Ki tetap di area aman.
+- **Verifikasi:** pastikan ukuran Ki relatif tetap selama tracking (framing melebar, bukan Ki mengecil drastis); pastikan tidak ada pan, tilt, atau lompatan; pastikan tidak ada properti LOCK yang terpotong di tepi frame pada 104% (kipas, panggangan, buku, kasir).
+- **Bila tracking editor menimbulkan masalah** (misalnya objek penting terpotong di tepi pada 104%), kurangi zoom awal sedikit (mis. 103%) — jangan regenerate video dengan meminta tracking ke generator.
+
+### Gerakan per detik (acuan A&M v1.1 + Supplement)
+
+| Waktu | Gerakan |
+|---|---|
+| 3,00–4,00 dtk | Tracking backward mulai. Ki terus berjalan pelan dari jalan menuju bagian depan warung, melalui sisi depan yang terbuka — tidak menembus meja atau bangku. Pak Darma tetap di belakang panggangan; Bu Rini tetap di sisi kanan Pak Darma. |
+| 4,00–5,50 dtk | Ki semakin dekat. Cahaya panggangan mulai menerangi bagian depan pakaian hitamnya; wajah putihnya mulai terlihat. Pak Darma terkejut ringan dan mulai penasaran; Bu Rini waspada, sedikit menegang. |
+| 5,50–7,00 dtk | Ki masih berjarak beberapa langkah dari panggangan. Tracking berlanjut. Ki tidak langsung berada di dalam warung tanpa berjalan — ia menempuh jarak itu langkah demi langkah. |
+
+**Transisi:** hard cut pada 7,00 dtk ke B03 (pergantian shot ke Medium Shot; Ki ~2,5 m dari panggangan sedang berjalan → Ki BERHENTI ~2 langkah dari Pak Darma; Pak Darma berhenti mengipasi, kipas tetap di tangan kanan di sisi tubuh; Bu Rini kanan agak ke belakang, satu buku; tanpa perubahan lokasi saat cut).
+**Output B02:** video statis 4 detik → tambah tracking backward editor → video final 4 detik, 1248×704, 24fps, video-only (audio bawaan generator dibuang).
+
+---
+
+## C04-B03 — TATAPAN PERTAMA (7–10 detik)
+
+**Starting image:** `b01-c04-b03-final-cinematic-image-v1-2.jpg`
+**Kamera:** STATIS saat generasi. Push-in ditambahkan di EDITOR (lihat di bawah) — JANGAN minta push-in ke generator (pelajaran C01: generator tidak bisa mengendalikan magnitudo zoom).
+**Komposisi (LOCK):** Medium Shot (Medium Two-Shot / Three-Shot). Pak Darma di kiri dekat panggangan; Ki Sasmita berdiri di depan panggangan, berhadapan dengan Pak Darma; Bu Rini terlihat di kanan agak ke belakang; jarak Ki dengan Pak Darma sekitar dua langkah; Ki tidak menyentuh panggangan. **Framing Medium Shot (pinggang ke atas) — tepi bawah memotong di pertengahan paha, BUKAN lutut; jangan melebarkan framing menjadi Medium Long Shot.**
+
+### Video prompt (image-to-video, bahasa Inggris) — GENERASI STATIS
+
+> Animate this exact starting image into a 3-second silent 16:9 cinematic 3D animation.
+>
+> CAMERA LOCK: The camera is completely static for the entire clip. Keep the exact same camera position, framing, perspective, and composition from the first frame to the last frame. No pan, no tilt, no zoom, no push-in, no tracking, no shake, and no drift. (The slow push-in for this beat will be added in the editor, not by the generator.)
+>
+> CHARACTERS:
+> • Ki Sasmita (old man, plain black shirt with a normal collar and black trousers, no hood, no robe, no cloak; plain white ball head with no hair; same two small black dot eyes and simple mouth as in the starting image; do not add eyebrows, a nose, eyelashes, hair, or any extra facial details): he has STOPPED exactly in front of the grill, about two steps from Pak Darma, and he stands completely still facing Pak Darma for the entire clip. He does not walk, shift position, or change his stance after stopping. His hands stay relaxed at his sides; he makes no threatening gestures. He does not touch the grill or the embers. His expression is cold and calm — he does not smile, he does not threaten with any gesture. His eyes stay on Pak Darma. His mouth stays still throughout the entire clip; he does not speak in this beat.
+> • Pak Darma (round white head, worn cream shirt, brown apron, dark sarong, standing behind the charcoal grill on the left; same two small black dot eyes and simple mouth as in the starting image; do not remove the eyes or mouth; do not add eyebrows, a nose, eyelashes, hair, or any extra facial details): he stands still behind the grill, watching Ki. His expression is curious, slightly confused, and still polite. His right hand keeps holding the round flat bamboo fan LOW at his side — the fan stays in his hand, partly visible at the bottom edge as in the starting image; do not bring it fully into frame and do not remove it. He does not lift, swing, or wave the fan; there is no fanning motion at all. His mouth stays still throughout the entire clip; he does not speak in this beat.
+> • Bu Rini (dark green blouse, long skirt; preserve her existing black hair bun exactly as shown in the starting image — do not add any extra hair, hairstyles, or hair accessories; same round white head, two small black dot eyes, simple mouth as in the starting image; do not add eyebrows, a nose, eyelashes, or any extra facial details): she stays at the right side, slightly behind, watching Ki. Her expression is suspicious. She does not approach Ki and does not move closer. She holds exactly ONE OPEN book with BOTH hands the whole time — the book is OPEN as in the starting image; it stays open, she does not close it, and there is no second book. Her mouth stays still throughout the entire clip; she does not speak in this beat.
+>
+> ENVIRONMENTAL MOTION:
+> • Thin smoke rises slowly from the grill, partly visible at the lower left. The smoke must remain thin and must not become a dense plume.
+> • The grill contains only small, dim red-orange charcoal embers at the bottom. The dim embers pulse extremely subtly. Do not generate visible flame tongues, fire jets, large glowing orange areas, flying sparks, or an expanding fire. The wooden rear panel behind the grill must remain dark brown throughout.
+> • The fog drifts extremely slowly. The moon stays fixed. All other lighting remains steady. The orange grill light shines on the lower part of Ki Sasmita's head; the top of his head and his clothes keep the blue night light. His cold gaze must read without any glowing-eye effect.
+>
+> No other people, customers, silhouettes, animals, vehicles, additional buildings, new lights, new objects, red eyes, or supernatural effects. No shadows of any watcher. No physical contact between any characters.
+>
+> Preserve the original composition and the exact placement of all existing objects. **Keep the Medium Shot framing exactly as in the starting image (waist up, bottom edge at mid-thigh) — do not widen the framing to show the knees or full legs.** The fan must stay in Pak Darma's right hand in every frame. The book stays open in Bu Rini's hands in every frame.
+>
+> Silent video. No generated audio, dialogue, narration, text, subtitles, logos, or watermarks.
+
+### Push-in editor (deterministik, setelah generasi statis lolos QC)
+
+- **Resep ffmpeg:** `zoompan=z='1+0.03*on/71':d=1:x='iw/2-(iw/zoom/2)':y='ih-ih/zoom':s=1248x704:fps=24` (72 frame 24fps, on=0..71, z=1,00→1,03, **BOTTOM ANCHOR** — bukan centered).
+- **Magnitudo:** 100% → 103% selama 3 detik, interpolasi linear, kecepatan konstan sangat pelan. Tanpa pan/tilt.
+- **Alasan bottom anchor (pelajaran C03-B03):** busur kipas di FCI B03 hanya ≈30 px tingginya di tepi bawah frame (rim anyaman puncak y≈970, dasar y=1000, x≈100–280 pada 1778×1000 → ≈21 px pada video 704 px). Push-in centered 103% akan memotong ≈10 px dari bawah dan menghilangkan separuh kipas; 105% centered hampir menghilangkan seluruhnya. Dengan `y='ih-ih/zoom'`, tepi bawah dipertahankan sehingga kipas tetap utuh terlihat.
+- **Cek margin atas:** crop atas pada 103% = 3% ≈ 21 px pada 704 px. Headroom Pak Darma 20,1% → tersisa ≈17,1%. Kepala Ki (headroom 41,1%) aman. Buku Bu Rini (kanan, tengah frame) aman; crop horizontal 1,5% per sisi ≈ 19 px — Bu Rini jauh di dalam frame.
+- **JANGAN** memakai push-in centered; **JANGAN** melebihi 103%.
+- **Verifikasi:** ukur lebar fitur wajah frame awal vs akhir (harus mengapit target 1,03×); pastikan framing akhir tetap Medium Shot (kepala Ki + Pak Darma utuh, Bu Rini + buku tetap terlihat); pastikan kipas TETAP TERLIHAT UTUH di frame akhir push-in (busur anyaman, bukan hanya satu garis kecil); pastikan tidak ada pan/tilt/drift; pastikan bagian atas kepala tidak terpotong dan masih punya margin aman.
+- **Bila push-in editor menimbulkan masalah** (misalnya kepala terpotong atau kipas hilang dari frame), kurangi magnitudo akhir sedikit (mis. 102%) — jangan regenerate video dengan meminta push-in ke generator. Hard gate: pada 103%, bagian atas kepala tidak boleh terpotong + kipas harus tetap terlihat jelas di tepi bawah.
+
+### Gerakan per detik (acuan A&M v1.1 + Supplement)
+
+| Waktu | Gerakan |
+|---|---|
+| 7,00–8,00 dtk | Push-in mulai. Ki BERHENTI tepat di depan panggangan, sekitar dua langkah dari Pak Darma. Kedua tangan tetap rileks di sisi tubuh. Pak Darma berhenti mengipasi arang (kipas tetap di tangan, di sisi tubuh). Bu Rini tetap diam di sisi kanan. |
+| 8,00–9,00 dtk | Ki berdiri diam dan menatap Pak Darma. Tidak ada gestur mengancam. Pak Darma penasaran, sedikit bingung, tetap sopan. Bu Rini curiga, tidak mendekat. |
+| 9,00–10,00 dtk | Tatapan pertama ditahan. Ki tidak berubah posisi setelah berhenti. Langkah kaki sudah berhenti. |
+
+**Transisi:** hard cut pada 10,00 dtk ke C05 (C05 membuka dengan Ki berbicara: "Kalau kamu ingin warungmu ramai, aku tahu caranya.").
+**Output B03:** video statis 3 detik → tambah push-in editor → video final 3 detik, 1248×704, 24fps, video-only.
+
+---
+
+## AUDIO SHEET — C04 (dipasang saat editing, BUKAN di klip AI)
+
+**Prinsip:** klip AI bisu; SFX + musik dipasang saat assembly. Audio Bahasa Indonesia tidak ada dialog — hanya ambience + SFX + musik (aturan proyek 11 Des 07:37 WIB: VO + SFX + musik; di C04 VO tidak ada karena tidak ada dialog). **Kontinuitas bed C01 → C02 → C03 → C04 (WAJIB): jangan memulai ulang bed audio saat C04 dimulai. Jangkrik, angin, dan drone A minor harus terasa BERLANJUT melewati cut C03 → C04. Jangan ada fade-in ulang yang membuat suasana terputus.** Bed audio C04 adalah kelanjutan bed C01–C03 (rekaman + level yang sama), bukan bed baru.
+
+### Dialog / TTS
+
+**TIDAK ADA dialog di klip ini. TIDAK ADA file TTS. TIDAK ADA VO bed.** Mulut ketiga karakter DIAM sepanjang klip (garis sederhana, tidak ada animasi bicara). Jangan membuat TTS untuk C04.
+
+### SFX (sinkron dengan gambar)
+
+| Waktu | SFX |
+|---|---|
+| 0,0–1,0 dtk (B01 awal) | Angin malam + ambience; Ki muncul dari gelap jalan — belum ada langkah kaki. |
+| 1,0–3,0 dtk (B01) | Langkah kaki Ki pelan dan teratur (~3 langkah, kadensi ~1,5 langkah/dtk, sinkron dengan fase berjalan 1,0–3,0 dtk); angin malam; bara arang berderak halus di kejauhan. |
+| 3,0–7,0 dtk (B02) | Langkah kaki Ki semakin jelas (~6 langkah, kadensi ~1,5 langkah/dtk, sinkron dengan fase berjalan 3,0–7,0 dtk) + gesekan kain pakaian sangat halus; bara panggangan berderak; angin malam. |
+| 7,0–10,0 dtk (B03) | Langkah kaki BERHENTI (tidak ada SFX langkah setelah 7,0 dtk); bara arang berderak; angin malam terdengar sesaat. |
+| Sepanjang klip | Jangkrik + angin malam sebagai bed (sama seperti C01–C03, BERLANJUT tanpa restart/fade-in ulang). |
+
+- **SFX kipas TIDAK ADA di C04** (kipas dipegang diam rendah di tangan kanan Pak Darma di semua beat — tidak ada gerakan kipasan yang diminta ke generator; lihat Kompromi/Pengungkapan no. 8). Jangan menambahkan SFX kipas.
+- **SFX langkah kaki hanya saat Ki berjalan** (B01: 1,0–3,0 dtk; B02: 3,0–7,0 dtk). Di B03 Ki berhenti — tidak ada SFX langkah setelah 7,0 dtk.
+- Jangan membuat derak bara lebih keras dari yang diperlukan; bara tetap di bawah ambience.
+
+### Musik
+
+- Drone akor A minor rendah yang sama seperti C01–C03, BERLANJUT dari C03 tanpa restart.
+- B01: musik ambient nada rendah sedikit lebih tegang dari C03.
+- B02: musik rendah meningkat sedikit (mengikuti Ki yang semakin dekat).
+- B03: **musik berhenti pada nada rendah yang tertahan, BUKAN sting keras** — drone menahan satu nada rendah, lalu berhenti; tanpa sting, tanpa jump-scare, tanpa musik dramatis tiba-tiba.
+- Jangan memakai musik horor mengejutkan (tanpa sting, tanpa jump-scare).
+
+### Bed ambience — konstruksi (WAJIB, pelajaran C02 + C03)
+
+- **Sumber:** raw mix C01 (`audio-mix-raw.wav`, 8,000 dtk, −26,60 LUFS) diperpanjang 8→10 dtk via crossfade-loop 0,3 dtk — resep yang sama dengan bed C02 (`audio-c02/bed-raw-10s.wav`) dan bed C03 (`audio-c03/bed-raw-10s.wav`, byte-identical dengan bed C02). **BUKAN dari stem mentah** (stem punya fade-in awal dan terbaca restart).
+- **Verifikasi level 100 ms pertama (terukur 11 Des, volumedetect):** bed ambience C02 (`audio-c02/ambience-bed-10s.wav`) mean −31,5 dB; raw mix C01 mean −32,0 dB; bed C03 mean −30,8 dB (100 ms pertama) — bed C02/C03 berlanjut pada level penuh dari 0,0 dtk, tanpa fade-in/restart. **Bed C04 harus cocok dalam ~1 dB dengan nilai ini pada 100 ms pertama** (mean sekitar −31 sampai −32 dB).
+- Bed berlanjut tanpa restart/fade-in ulang melewati ketiga beat dan melewati cut C03 → C04.
+
+### Mixing (assembly)
+
+- Target loudness: −14 LUFS (standar proyek).
+- Batas true peak maksimum: −1 dBTP. **Pelajaran C01–C03:** karena encoding AAC menambah ~0,16–0,22 dB overshoot, targetkan true peak −1,3 sampai −1,5 dBTP di WAV sebelum mux agar hasil akhir AAC tetap di bawah −1 dBTP. Verifikasi true peak SETELAH mux AAC (overshoot C02: +0,20 dB; C03: +0,04 dB).
+- **Tidak ada VO bed di C04** (tidak ada dialog). Mix = ambience bed + SFX + musik, digabung via amix dengan **`normalize=0`** (pelajaran C03 — amix default `normalize=1` membagi mix jadi 2 dan memaksa loudnorm limiter berat; `normalize=0` memberi raw mix −21,62 LUFS / TP −3,67 dB, profil yang sama persis dengan C02, tanpa clipping). JANGAN amix 4-input + adelay (pelajaran audio dub).
+- SFX langkah kaki + musik harus terdengar jelas tetapi tetap di bawah ambience yang dominan; langkah kaki B02 sedikit lebih jelas dari B01 (mengikuti Ki yang semakin dekat).
+- Verifikasi volume per detik sebelum mux (aturan audio dub proyek). Tidak ada transkripsi dialog untuk C04 (tidak ada dialog).
+
+---
+
+## QC CHECKLIST — VIDEO RENDER C04 (cek pada video aktual, bukan gambar diam)
+
+### B01 (0–3 dtk, statis sepenuhnya)
+- [ ] Kamera benar-benar statis — tidak ada drift, zoom, atau goyangan (bandingkan frame 0,0 dtk vs 3,0 dtk; bulan/atap tidak bergeser antar frame).
+- [ ] 0,00–1,00 dtk: Ki muncul dari bagian gelap jalan di kejauhan — sosok kecil (≈11–15% tinggi frame) dengan sedikit rim light agar bentuk tubuhnya terbaca; tidak ada karakter lain di jalan.
+- [ ] 1,00–3,00 dtk: Ki mulai berjalan perlahan menuju warung (~0,6 m/dtk, ~1,2 m, ~3 langkah pelan), langkah kecil wajar, kedua kaki menapak bergantian, tidak melayang/meluncur; gerakan tidak tergesa-gesa.
+- [ ] Tangan Ki rileks di sisi tubuh; tidak ada gestur mengancam.
+- [ ] Wajah Ki belum menjadi fokus — siluet tubuh tenang; tidak ada mata merah atau efek supernatural.
+- [ ] Warung background kanan, panggangan bara redup (tanpa lidah api) — cahaya oranye panggangan terlihat jauh di depan; kabut/asap tipis.
+- [ ] Jalan kampung kosong — tidak ada meja/bangku/kios di sepanjang jalan; tidak ada kendaraan, lampu baru, atau karakter baru yang muncul.
+- [ ] Mata dan mulut Ki tidak berubah (dua mata titik hitam + mulut sederhana tetap ada bila wajah terlihat; tidak ada alis/hidung/bulu mata/rambut yang muncul).
+- [ ] Mulut SEMUA karakter DIAM (tidak ada dialog di C04, tidak ada animasi bicara).
+- [ ] Framing identik dengan Final Cinematic Image B01 v1.1 (Wide Shot, jalan memenuhi sebagian besar frame, warung background kanan).
+
+### B02 (3–7 dtk, statis → tracking backward editor 104%→100%)
+- [ ] Generasi statis: kamera benar-benar statis (bandingkan frame awal vs akhir SEBELUM tracking editor).
+- [ ] 3,00–7,00 dtk: Ki berjalan TERUS ke kiri menuju panggangan (~0,9 m/dtk, ~3,5 m, ~6 langkah pelan), tidak menembus meja/bangku, tangan rileks di sisi tubuh; ia menempuh jarak itu langkah demi langkah (tidak teleportasi).
+- [ ] Tracking backward editor: halus, kecepatan konstan, zoom-out 104%→100% total (ukur lebar fitur wajah/frame awal vs akhir — harus mengapit target 0,96×); tanpa pan, tilt, atau lompatan; ukuran Ki relatif tetap selama tracking.
+- [ ] Pada 104% tidak ada properti LOCK yang terpotong di tepi frame (kipas, panggangan, buku, kasir); headroom Pak Darma aman (puncak bola 38,7% tinggi frame).
+- [ ] Pak Darma di belakang panggangan, kipas tangan kanan rendah; Bu Rini kanan, satu buku kedua tangan; keduanya mengarah ke Ki; mulut keduanya DIAM.
+- [ ] Buku TERTUTUP cokelat hardcover di kedua tangan Bu Rini — tidak terbuka, tidak spiral, tidak berpindah tangan; tepat satu buku.
+- [ ] Pak Darma tidak mengangkat/mengipas kipas; Bu Rini tidak mendekat ke Ki; tanpa kontak fisik.
+- [ ] Ekspresi Ki tenang + dingin + tatapan lurus (tidak tersenyum lebar); Pak Darma terkejut ringan + mulai penasaran; Bu Rini waspada + sedikit menegang.
+- [ ] Bara berdenyut redup — TIDAK membesar jadi api; tidak ada lidah api, semburan, area oranye besar, atau percikan; panel belakang panggangan tetap gelap (tidak oranye).
+- [ ] Asap tipis naik terus-menerus dari panggangan (tidak jadi plume padat).
+- [ ] Tidak ada karakter, kendaraan, lampu baru, atau objek baru yang muncul.
+- [ ] Cut 3,0 dtk dari B01 mulus sebagai pergantian shot: keadaan karakter cocok (Ki mid-stride di jalan → Ki ~6 m dari panggangan berjalan ke kiri; Pak Darma di belakang panggangan + kipas tangan kanan rendah + Bu Rini satu buku di kedua sisi cut); jarak Ki ke panggangan kontinu (tanpa teleportasi).
+
+### B03 (7–10 dtk, statis → push-in editor 100%→103% bottom anchor)
+- [ ] Generasi statis: kamera benar-benar statis (bandingkan frame awal vs akhir SEBELUM push-in editor).
+- [ ] 7,00–10,00 dtk: Ki BERHENTI tepat di depan panggangan, ~2 langkah dari Pak Darma, berdiri diam menatap Pak Darma; tidak berubah posisi setelah berhenti; tangan rileks di sisi tubuh; tidak menyentuh panggangan/bara; tidak ada gestur mengancam.
+- [ ] Pak Darma berhenti mengipasi; kipas tetap di tangan kanan, rendah di sisi tubuh; Pak Darma penasaran, sedikit bingung, tetap sopan.
+- [ ] Bu Rini tetap di kanan agak ke belakang, satu buku TERBUKA di kedua tangan; tidak mendekat ke Ki; buku tetap terbuka (tidak menutup), tidak ada buku kedua.
+- [ ] Push-in editor: halus, konstan, 100%→103% total (ukur lebar fitur wajah awal vs akhir — harus mengapit target 1,03×); **bottom anchor** (bukan centered); tanpa pan, tilt, atau lompatan; jangan melebihi 103%.
+- [ ] Framing akhir tetap Medium Shot (pinggang ke atas, tepi bawah pertengahan paha): kepala Ki + Pak Darma UTUH (tidak terpotong, headroom Pak Darma tersisa ≈17,1% dari 20,1%); Bu Rini + buku tetap terlihat.
+- [ ] Kipas TETAP TERLIHAT UTUH di frame akhir push-in (busur anyaman jelas di tepi bawah, bukan hanya satu garis kecil) — hard gate: bila kipas hilang, kurangi magnitudo push-in (mis. 102%), jangan regenerate.
+- [ ] Mulut SEMUA karakter DIAM sepanjang beat (tidak ada dialog).
+- [ ] Cahaya oranye panggangan menyinari bagian bawah kepala Ki; bagian atas kepala + pakaian tetap menerima cahaya malam biru; tatapan dingin terbaca TANPA efek mata bercahaya.
+- [ ] Bara berdenyut redup; panel belakang panggangan tetap gelap; asap tipis naik.
+- [ ] Tidak ada karakter, kendaraan, lampu baru, atau objek baru yang muncul.
+- [ ] Cut 7,0 dtk dari B02 mulus sebagai pergantian shot: keadaan karakter cocok (Ki ~2,5 m sedang berjalan → Ki BERHENTI ~2 langkah dari Pak Darma; Pak Darma berhenti mengipasi + kipas tangan kanan; Bu Rini kanan agak ke belakang + satu buku di kedua sisi cut).
+
+### Audio
+- [ ] Bed C01–C03 (jangkrik + angin + drone A minor) BERLANJUT melewati cut C03 → C04 tanpa restart dan tanpa fade-in ulang (level 100 ms pertama cocok ~−31 sampai −32 dB mean).
+- [ ] TIDAK ADA dialog/TTS di C04 (mulut semua karakter diam; tidak ada file TTS).
+- [ ] SFX langkah kaki Ki: B01 ~3 langkah pelan (1,0–3,0 dtk); B02 ~6 langkah semakin jelas (3,0–7,0 dtk); B03 langkah BERHENTI (tidak ada SFX langkah setelah 7,0 dtk).
+- [ ] TIDAK ADA SFX kipas di C04.
+- [ ] Musik: drone rendah sedikit lebih tegang di B01, meningkat sedikit di B02, **berhenti pada nada rendah yang tertahan di B03 — BUKAN sting keras**; tidak ada musik dramatis tiba-tiba / jump-scare.
+- [ ] Bara berderak halus di bawah ambience; tidak menutupi SFX langkah.
+
+### Assembly
+- [ ] Cut 3,0 dtk dan 7,0 dtk tidak memiliki crossfade (hard cut); cut 10,0 dtk ke C05 juga hard cut.
+- [ ] Total durasi tepat 10 detik.
+- [ ] Upscale 1920×1080, 24fps, H.264 + AAC stereo 48 kHz.
+- [ ] Loudness −14 LUFS; true peak ≤ −1 dBTP (diukur SETELAH mux AAC).
+
+### Umum
+- [ ] 16:9, durasi per beat benar (B01 3 dtk, B02 4 dtk, B03 3 dtk), silent (audio bawaan generator dibuang bila ada).
+- [ ] Tidak ada teks, subtitle, logo, atau watermark di video.
+- [ ] Tidak ada efek supernatural (tanpa cahaya aneh, tanpa bayangan makhluk, tanpa mata merah, tanpa Penunggu).
+- [ ] Kipas bambu tetap di tangan kanan Pak Darma di SEMUA beat dan SEMUA frame.
+- [ ] Tepat satu Ki Sasmita, satu Pak Darma, satu Bu Rini, satu kipas, satu panggangan kotak kayu, satu buku utang di SEMUA beat.
+- [ ] Jalan kampung tetap kosong di seluruh klip; Ki tidak melanjutkan ke halaman belakang (jalur halaman ritual TIDAK diperlihatkan di B01).
+
+**Bila salah satu cek gagal:** jangan lanjut ke C05 — perbaiki prompt/generasi C04 dulu (aturan ChatGPT: jangan membuat banyak prompt sekaligus tanpa menguji hasil pertama; kegagalan gerakan atau konsistensi di satu beat harus diperbaiki sebelum pola kesalahan itu terbawa ke beat berikutnya). Pertahankan standar C01–C03: gerakan tidak berlebihan, kamera sesuai A&M, suara atmosfer tidak monoton, dan QC per beat sebelum lanjut.
+
+---
+
+## KOMPROMI / PENGUNGKAPAN (jujur ke ChatGPT — jangan dibuka ulang tanpa alasan)
+
+1. **B01 FCI v1.1 — struktur kecil gelap di tepi kiri jalan** (x~450–600, y~650–750, tampak seperti meja kecil di semak/pagar) — ambigu, dicatat sebagai observasi bukan cacat terkonfirmasi; file LOCK jadi tidak dibuka ulang (diterima di QC FCI C04, 11 Des ~21:24 WIB).
+2. **B02 FCI v1.3 — asap di atas panggangan sedikit lebih berat/gelap dari asap alami** (artefak recolor deterministik, halus pada skala frame penuh) — diterima di QC FCI C04.
+3. **B02 FCI v1.3 — satu titik pijar kecil kuning-putih di tengah bara** (~x280, y1000; 249 px) — terbaca sebagai bara menyala, bukan lidah api — diterima di QC FCI C04.
+4. **B02 FCI v1.3 — celemek Pak Darma tetap berpendar oranye hangat** (cahaya pantulan api, sudah ada di aslinya — bukan api) — diterima di QC FCI C04.
+5. **B02 FCI v1.3 — tepi atas buku menunjukkan garis blok halaman tipis yang lebih terang** (normal untuk hardcover) — diterima di QC FCI C04.
+6. **B03 FCI v1.2 — busur kipas hanya ~30 px di tepi bawah** (konsekuensi crop Medium Shot, ≈21 px pada video 704 px) — diterima di QC FCI C04; push-in B03 memakai bottom anchor justru untuk menjaga kipas ini tetap terlihat.
+7. **Buku Bu Rini berubah dari TERTUTUP (B02) menjadi TERBUKA (B03) di cut 7,0 dtk** — satu buku yang sama, bukan buku kedua atau duplikasi; sudah PASS eksplisit di QC FCI C04 ("satu buku terbuka… tanpa buku kedua"). Prompt B02 menyatakan buku tetap TERTUTUP; prompt B03 menyatakan buku tetap TERBUKA seperti starting image. Perubahan terjadi di pergantian shot (seperti buku C03 yang berubah dari datar menjadi vertikal — accepted deviation).
+8. **Klarifikasi untuk QC (bukan perubahan LOCK):** A&M v1.1 B03 menulis "Pak Darma berhenti mengipasi arang", sementara tabel gerakan A&M B01/B02 tidak menggambarkan gerakan kipasan apa pun dan pose FCI menunjukkan kipas dipegang diam rendah di tangan kanan. Prompt video di sheet ini menjaga kipas tetap DIAM rendah di tangan kanan di SEMUA beat (tidak ada gerakan kipasan yang diminta ke generator), sesuai pose FCI dan preseden C03 (kipas diam, tanpa SFX kipas). Bila ChatGPT menghendaki kipasan lembut di B01/B02, prompt akan direvisi — sheet ini menunggu keputusan itu.
+9. **B03 FCI v1.2 — verdict LOCK didasarkan pada pengukuran dan verifikasi yang dilaporkan, bukan inspeksi ulang file B03 secara langsung** (URL B03 tidak disertakan pada pesan QC FCI; dicatat transparan oleh ChatGPT, 11 Des ~21:24 WIB). Pengukuran framing ulang: tepi bawah pertengahan paha, bukan lutut — framing sudah Medium Shot.
+10. **B03 FCI v1.2 berukuran 1778×1000** (bukan 1920×1080 seperti B01/B02) — rasio tetap 16:9; tidak berpengaruh pada resep kamera berbasis persentase.
+11. **Supplement A&M §7 item 17 sudah TIDAK BERLAKU:** klaim "FCI B03 v1.2 masih lutut ke atas (Medium Long Shot), belum LOCK" sudah DIBANTAH oleh pengukuran ulang FCI QC (tepi bawah pertengahan paha) + verdict ChatGPT LOCK 3/3 (11 Des ~21:24 WIB). Audit 21:14 WIB itu tampaknya mengukur v1.1, bukan v1.2. Sheet ini memakai fakta yang sudah dikoreksi: framing B03 v1.2 SUDAH Medium Shot dan LOCK.
+12. **Tidak ada dialog/TTS di C04** — audio hanya ambience + SFX + musik; tidak ada VO bed yang perlu dibangun.
+13. **Limit video harian generator habis 11 Des sore** (error 429 video_daily_budget_exhausted ~17:44 WIB). Sheet ini ditulis dan di-QC dulu; render per beat HANYA setelah limit dipastikan sudah reset. Jangan mengulang generate setelah 429.
