@@ -13,11 +13,11 @@
 |  | Dialog asli (v1) | Dialog baru (v1.1) |
 |---|---|---|
 | D1 | "Kalau kamu ingin warungmu ramai, aku tahu caranya." (8 kata) | "Warungmu bisa ramai." (3 kata) |
-| D2 | "Aku bisa membuat orang-orang datang berbondong-bondong. Uangmu tidak akan pernah habis." (11 kata) | "Orang datang berbondong-bondong. Uangmu takkan habis." (7 kata) |
+| D2 | "Aku bisa membuat orang-orang datang berbondong-bondong. Uangmu tidak akan pernah habis." (11 kata) | "Orang datang berbondong-bondong. Uangmu takkan habis." (6 kata) |
 | D3 | "Setiap kekayaan punya harga." (4 kata) | "Kekayaan punya harga." (3 kata) |
 | D4 | "Kamu hanya perlu siap membayarnya." (5 kata) | "Kamu harus siap membayarnya." (4 kata) |
 
-Total: 28 kata → 17 kata. Waktu bicara total ±8,5 dtk pada 125–140 wpm, muat di klip 10 dtk dengan jeda dan tahan reaksi.
+Total: 28 kata → 16 kata. Waktu bicara total ±7,9 dtk pada 125–140 wpm, muat di klip 10 dtk dengan jeda dan tahan reaksi.
 
 ---
 
@@ -56,16 +56,16 @@ Total: 28 kata → 17 kata. Waktu bicara total ±8,5 dtk pada 125–140 wpm, mua
 | Waktu | Gerakan |
 |---|---|
 | 2,0–2,1 dtk | Push-in mulai. Ki tetap di tempat. |
-| 2,1–3,9 dtk | Ki sedikit mengangkat satu tangan dengan telapak terbuka ke arah Pak Darma ketika menyampaikan janji — tangan TIDAK menyentuh panggangan atau bara. Pak Darma tidak bergerak dari panggangan; matanya sedikit lebih terbuka (terkejut, mulai tertarik). Dialog: "Orang datang berbondong-bondong." (±1,92 dtk pada 125 wpm). |
-| 3,9–4,3 dtk | Jeda pendek setelah kata "berbondong-bondong". Tangan Ki tetap terangkat sebentar dengan telapak terbuka, lalu mulai turun. |
-| 4,3–5,7 dtk | Dialog berlanjut: "Uangmu takkan habis." (±1,44 dtk pada 125 wpm). Tangan Ki kembali rileks di sisi tubuh. Pak Darma masih tergoda tapi ragu — belum tersenyum, belum menunjukkan keserakahan. Bu Rini di background tetap diam, curiga, tidak menyetujui secara ekspresi. |
-| 5,7–6,0 dtk | Push-in selesai di posisi akhir. Reaksi ditahan sebentar sebelum cut. |
+| 2,1–3,54 dtk | Ki sedikit mengangkat satu tangan dengan telapak terbuka ke arah Pak Darma ketika menyampaikan janji — tangan TIDAK menyentuh panggangan atau bara. Pak Darma tidak bergerak dari panggangan; matanya sedikit lebih terbuka (terkejut, mulai tertarik). Dialog: "Orang datang berbondong-bondong." (1,44 dtk, ±125 wpm). |
+| 3,54–3,94 dtk | Jeda 0,4 dtk setelah kata "berbondong-bondong". Tangan Ki tetap terangkat sebentar dengan telapak terbuka. |
+| 3,94–5,38 dtk | Dialog berlanjut: "Uangmu takkan habis." (1,44 dtk, ±125 wpm). Tangan Ki mulai turun. Pak Darma masih tergoda tapi ragu — belum tersenyum, belum menunjukkan keserakahan. Bu Rini di background tetap diam, curiga, tidak menyetujui secara ekspresi. |
+| 5,38–6,0 dtk | Tangan Ki kembali rileks di sisi tubuh. Push-in selesai di posisi akhir. Reaksi ditahan sebentar sebelum cut. |
 
 **Arah pandang:** Ki mengarah ke Pak Darma; Pak Darma mengarah ke Ki; Bu Rini mengarah ke keduanya.
 
 **Ekspresi:** Ki percaya diri dan tenang, tidak terburu-buru. Pak Darma terkejut, mulai tertarik. Bu Rini curiga.
 
-**Audio / SFX (sinkron):** Bara arang; musik drone rendah sedikit meningkat; suara malam tetap ada. Dialog Ki 2,1–5,7 dtk dengan jeda pendek di 3,9–4,3 dtk.
+**Audio / SFX (sinkron):** Bara arang; musik drone rendah sedikit meningkat; suara malam tetap ada. Dialog Ki 2,1–5,38 dtk dengan jeda 0,4 dtk di 3,54–3,94 dtk.
 
 **Transisi ke B03:** Cut langsung pada 6,0 dtk.
 
@@ -105,14 +105,14 @@ Total: 28 kata → 17 kata. Waktu bicara total ±8,5 dtk pada 125–140 wpm, mua
 
 | Waktu | Gerakan |
 |---|---|
-| 8,0–9,7 dtk | Pak Darma tetap berdiri di belakang panggangan. Tangan yang memegang kipas bambu diam (tidak dikibaskan). Ia menatap Ki Sasmita. Tidak mengangguk atau menyetujui. Mulut tertutup — ia TIDAK menjawab. Dialog Ki (terdengar dari luar fokus kamera): "Kamu harus siap membayarnya." (±1,71 dtk pada 140 wpm). Ki tetap tenang dan tidak bergerak; Bu Rini khawatir, mengamati keduanya. |
-| 9,7–10,0 dtk | Reaksi ditahan: Pak Darma tetap terdiam dengan mulut tertutup. Musik drone rendah mencapai ketegangan tertinggi B01, lalu menahan nada sebentar. |
+| 8,0–9,72 dtk | Pak Darma tetap berdiri di belakang panggangan. Tangan yang memegang kipas bambu diam (tidak dikibaskan). Ia menatap Ki Sasmita. Tidak mengangguk atau menyetujui. Mulut tertutup — ia TIDAK menjawab. Dialog Ki (terdengar dari luar fokus kamera): "Kamu harus siap membayarnya." (1,72 dtk, ±139,5 wpm). Ki tetap tenang dan tidak bergerak; Bu Rini khawatir, mengamati keduanya. |
+| 9,72–10,0 dtk | Reaksi ditahan: Pak Darma tetap terdiam dengan mulut tertutup. Musik drone rendah mencapai ketegangan tertinggi B01, lalu menahan nada sebentar. |
 
 **Arah pandang:** Pak Darma mengarah ke Ki (kanan frame); Ki mengarah ke Pak Darma; Bu Rini mengarah ke keduanya.
 
 **Ekspresi:** Pak Darma terkejut, bingung, mulai tergoda oleh janji kekayaan — ada ketakutan dan keraguan. Jangan membuatnya langsung serakah. Ki tetap tenang. Bu Rini khawatir.
 
-**Audio / SFX (sinkron):** Musik drone rendah mencapai ketegangan tertinggi B01; bara arang berderak. Setelah dialog selesai, musik menahan nada sebentar. Dialog Ki 8,0–9,7 dtk.
+**Audio / SFX (sinkron):** Musik drone rendah mencapai ketegangan tertinggi B01; bara arang berderak. Setelah dialog selesai, musik menahan nada sebentar. Dialog Ki 8,0–9,72 dtk.
 
 **Akhir klip:** Pada detik terakhir (10,0 dtk): Cut to black di tahap editing — tanpa panel hitam, tanpa tulisan, tanpa subtitle, tanpa logo. Musik berhenti atau meninggalkan satu nada rendah yang terputus.
 
@@ -123,11 +123,11 @@ Total: 28 kata → 17 kata. Waktu bicara total ±8,5 dtk pada 125–140 wpm, mua
 | Dialog | Kata | Waktu bicara | Tempo | Beat |
 |---|---|---|---|---|
 | D1 "Warungmu bisa ramai." | 3 | 0,2–1,6 dtk (1,44 dtk) | ±125 wpm | B01 (0–2 dtk) + tahan 0,4 dtk |
-| D2 "Orang datang berbondong-bondong. Uangmu takkan habis." | 7 | 2,1–5,7 dtk (3,36 dtk + jeda 0,4 dtk) | ±125 wpm | B02 (2–6 dtk) + tahan 0,3 dtk |
+| D2 "Orang datang berbondong-bondong. Uangmu takkan habis." | 6 | 2,1–5,38 dtk (2,88 dtk + jeda 0,4 dtk) | ±125 wpm | B02 (2–6 dtk) + tahan 0,62 dtk |
 | D3 "Kekayaan punya harga." | 3 | 6,4–7,8 dtk (1,44 dtk) | ±125 wpm | B03 (6–8 dtk) + menunduk 0,4 dtk + tahan 0,2 dtk |
-| D4 "Kamu harus siap membayarnya." | 4 | 8,0–9,7 dtk (1,71 dtk) | ±140 wpm | B04 (8–10 dtk) + tahan 0,3 dtk |
+| D4 "Kamu harus siap membayarnya." | 4 | 8,0–9,72 dtk (1,72 dtk) | ±139,5 wpm | B04 (8–10 dtk) + tahan 0,28 dtk |
 
-Semua dialog kini berada pada tempo natural 125–140 wpm dengan jeda dan tahan reaksi sebelum cut. Durasi klip tetap 10 dtk, batas beat tetap 2+4+2+2 dtk, Scene Design C05 v1.2 tidak diubah. Catatan: dialog yang dipadatkan ini MENGUBAH naskah (kata demi kata) — bila v1.1 ini LOCK, naskah di Flow Design Sheet dan Scene Design Sheet C05 perlu diperbarui mengikuti dialog baru.
+Semua dialog kini berada pada tempo natural 125–140 wpm dengan jeda dan tahan reaksi sebelum cut. Durasi klip tetap 10 dtk, batas beat tetap 2+4+2+2 dtk, Scene Design C05 v1.2 tidak diubah. Catatan: dialog yang dipadatkan ini MENGUBAH naskah (kata demi kata) — tercatat sebagai revisi naskah untuk Flow Design Sheet dan Scene Design Sheet C05 (hanya teks, tanpa menggambar ulang keempat panel Scene Design). Nuansa yang hilang dari dialog asli: D1 tidak lagi menyebut Ki tahu caranya; D2 kehilangan "Aku bisa membuat"; D3 kehilangan "Setiap"; D4 "harus siap" lebih tegas/mengancam daripada "hanya perlu siap" — nuansa yang justru cocok untuk Ki.
 
 ---
 
