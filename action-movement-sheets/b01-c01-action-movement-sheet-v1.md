@@ -1,7 +1,8 @@
 # B01 — C01 ESTABLISHING WARUNG SEPI
-## Action & Movement Sheet v1
+## Action & Movement Sheet v1.1
 
 **Klip:** B01-C01 — Establishing Warung Sepi
+**Revisi v1.1:** gerakan daun pohon ditambahkan ke anotasi visual B01 (panah bergelombang amber di dedaunan kiri + keterangan di baris gerakan); gerakan lampu minyak berkedip DIHAPUS dari timing B01 karena tidak ada dasar visual di Scene Design yang LOCK — cahaya bulan dan bara dipertahankan, tanpa lampu baru.
 **Durasi:** 8 detik (0–8 dtk)
 **Panel:** 2 (C01-B01, C01-B02)
 **Acuan:** B01 Scene Design Sheet C01 v1.1 (LOCK) — komposisi, identitas, properti, dan blocking TIDAK berubah. Sheet ini hanya menerjemahkan gambar diam menjadi gerakan yang terukur.
@@ -21,7 +22,7 @@
 |---|---|
 | 0,0–1,0 dtk | Frame diam. Asap tipis mulai terlihat naik dari panggangan. |
 | 1,0–2,0 dtk | Asap naik perlahan dan melengkung tipis ke arah angin. Bara arang berdenyut redup (nyala naik-turun sangat halus). |
-| 2,0–3,0 dtk | Lampu minyak berkedip satu kali, sangat halus. Daun pohon di kiri frame bergoyang pelan tertiup angin. |
+| 2,0–3,0 dtk | Daun pohon di kiri frame bergoyang pelan tertiup angin. Cahaya bulan dan bara tetap seperti gambar terkunci. |
 | 3,0–4,0 dtk | Semua gerakan lingkungan berlanjut dengan kecepatan yang sama. Tidak ada perubahan komposisi. |
 
 **Arah pandang:** Tidak ada karakter — tidak ada arah pandang.
