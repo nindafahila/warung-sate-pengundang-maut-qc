@@ -10,7 +10,18 @@
 **Acuan LOCK:** B01 Scene Design Sheet C04 v1.2 (LOCK) · A&M C04 v1.1 (LOCK, 11 Des ~14:17–14:18 WIB) + Supplement kuantifikasi (frame, kecepatan jalan, resep kamera — TIDAK mengubah v1.1) · Final Cinematic Images C04 (B01 v1.1 + B02 v1.3 + B03 v1.2, LOCK 3/3, 11 Des ~21:24 WIB)
 **Karakter:** Ki Sasmita (pria tua, kemeja hitam kerah biasa + celana hitam, tanpa kerudung/jubah, kepala bola putih polos tanpa rambut, tangan rileks di sisi tubuh), Pak Darma (kepala bola putih polos, kemeja krem lusuh, celemek cokelat, sarung gelap; kipas bambu bulat datar tetap di tangan kanannya), dan Bu Rini (blus hijau tua, rok panjang, rambut hitam sanggul; memegang SATU buku utang).
 **Dialog:** TIDAK ADA dialog di klip ini. **Video AI bisu; tidak ada TTS.** Audio hanya ambience + SFX + musik (lihat Audio Sheet).
-**Status:** v1.6 — PASS — BOLEH DIRENDER B01 v2 (verdict ChatGPT 11 Des ~22:04 WIB). Revisi dari v1.5 (REVISE 11 Des ~22:01 WIB — satu koreksi teks, lihat Riwayat revisi di bawah).
+**Status:** v1.6 — PASS — B01 v2 LOCK DENGAN KOMPROMI TERCATAT (verdict ChatGPT 11 Des ~22:10 WIB). B02/B03 HOLD DICABUT — lanjut B02 dengan sheet v1.6 ini tanpa mengubah desain, blocking, properti, atau prompt B02/B03. Revisi dari v1.5 (REVISE 11 Des ~22:01 WIB — satu koreksi teks, lihat Riwayat revisi di bawah).
+
+**Catatan LOCK B01 v2 (WAJIB — verdict ChatGPT 11 Des ~22:10 WIB, PASS — LOCK DENGAN KOMPROMI TERCATAT):**
+- File master: `b01-c04-b01-video-v2.mp4` — 3,000 detik tepat, 1248×704, 24fps, video-only, 587.148 byte (render 11 Des ~22:05 WIB, satu percobaan, prompt v1.6 verbatim + FCI B01 v1.1 yang sama, tanpa 429; output mentah `media-generation-b01-c04-b01-video-v2-0-0709a574-0a3e-4503-8588-39bb8aa796da.mp4`, 643.870 byte, snapshot `34ff0cab-0057-42c4-909a-933ac8c380d8:u093jw`; durasi mentah sudah tepat 3,000 dtk).
+- Status teknis gate: **11/12 PASS. Gate 5: FAIL — WAIVED.** Bukan 12/12 PASS. ChatGPT tidak menyebut gate 5 lolos — waiver diberikan karena penyimpangan terukur dan terbatas (~45px dalam detik pertama), gerakan tetap masuk akal secara sinematik (Ki terlihat berjalan mendekati warung, bukan bergerak aneh atau teleportasi), dan perbaikan lokal berisiko lebih besar daripada manfaatnya (membekukan seluruh tubuh lalu menyambung ke posisi t=1,0 akan menghasilkan lompatan posisi yang terlihat).
+- **1. B01 v2 diterima dengan gerakan Ki dimulai sejak awal klip, bukan setelah diam satu detik.** (Gate 5: Ki diam 0,0–1,0 dtk — FAIL; centroid kepala bergerak monoton cx 500,6 → 545,8 dalam detik pertama; pose t=0,25 sudah mid-stride.)
+- **2. Tangan Ki berwarna putih pucat, berbeda dari FCI yang hitam; deviasi diterima.** (Kontinuitas tangan: DEVIASI DITERIMA. Bentuk sarung tangan masih sesuai gaya stickman, tidak muncul jari atau anatomi tangan manusia; warna putih memang berbeda dan terlihat pada crop. Tidak perlu recolor lokal karena berisiko merusak bentuk sarung tangan dan menimbulkan artefak.)
+- **3. Semua elemen lain yang sudah lolos tetap dikunci.**
+- **4. Tidak boleh mengubah FCI atau prompt B01 yang sudah menjadi master.**
+- **5. B02/B03 sekarang boleh dilanjutkan.** (HOLD dicabut ChatGPT 11 Des ~22:10 WIB.)
+- Keputusan ChatGPT: **jangan re-render B01 v3.** Satu percobaan tambahan hanya untuk memperbaiki timing awal tidak sebanding dengan risiko munculnya masalah baru (mis. morphing identitas seperti pada v1).
+- B01 v1 tetap arsip kegagalan (FAIL/ARCHIVE), jangan dipakai.
 
 **Riwayat revisi:**
 - v1 (11 Des ~21:27 WIB): sheet pertama. Verdict ChatGPT 11 Des ~21:29 WIB: **REVISE — JANGAN RENDER DULU** (struktur kuat, banyak bagian PASS; lima koreksi wajib masuk v1.1; FCI C04 tetap LOCK 3/3, A&M C04 v1.1 tetap LOCK).
