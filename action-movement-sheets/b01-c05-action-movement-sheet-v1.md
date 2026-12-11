@@ -17,7 +17,7 @@
 | D3 | "Setiap kekayaan punya harga." (4 kata) | "Kekayaan punya harga." (3 kata) |
 | D4 | "Kamu hanya perlu siap membayarnya." (5 kata) | "Kamu harus siap membayarnya." (4 kata) |
 
-Total: 28 kata → 16 kata. Waktu bicara total ±7,9 dtk pada 125–140 wpm, muat di klip 10 dtk dengan jeda dan tahan reaksi.
+Total: 28 kata → 16 kata. Total waktu pengucapan ±7,48 detik. Total rentang dialog termasuk jeda 0,4 detik ±7,88 detik (dibulatkan ±7,9 detik). Seluruh dialog berada pada tempo 125–140 wpm, muat di klip 10 dtk dengan jeda dan tahan reaksi.
 
 ---
 
