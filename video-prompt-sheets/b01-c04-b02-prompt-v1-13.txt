@@ -1,0 +1,60 @@
+Animate this exact starting image into a 4-second silent 16:9 cinematic 3D animation.
+
+CRITICAL CHARACTER IDENTITY AND PROP CONTINUITY LOCK — HIGHEST PRIORITY
+
+1. PAK DARMA — ABSOLUTE FACE IDENTITY LOCK
+- Pak Darma's head is a perfectly plain, smooth, white spherical head. His facial design consists of exactly two small black dot eyes and one simple black mouth.
+- ABSOLUTELY NO EYEBROWS. No eyebrow lines, eyebrow strokes, dark marks above the eyes, brow ridges, or eyebrow-like shadows. This prohibition applies to every head angle, including frontal, three-quarter, and side views, and during every facial expression.
+- No hair, no hairstyle, no eyelashes, and no nose. Do not add facial details to make his expression more expressive.
+- Pak Darma's emotional expression must be communicated through the simple mouth shape and body posture only. Preserve the original FCI face design exactly throughout the entire shot. Do not reinterpret, embellish, or redesign his face.
+- Important distinction: Bu Rini MUST retain her existing black hair bun exactly as shown in the starting image. Do not remove or alter her hair. Do not transfer any hairstyle from Bu Rini to Pak Darma.
+2. GRILL EMBER — LOW-LUMINANCE CONTINUITY LOCK
+- Preserve the exact rectangular wooden charcoal grill from the starting image.
+- The grill contains charcoal and the existing dim embers ONLY. Do not add satay skewers, meat, sticks, utensils, plates, or any new object to the grill. Satay skewers visible at the warung serving counter must remain at that counter and must never appear on the foreground grill.
+- The charcoal must remain mostly dark, dull, and nearly black throughout the clip.
+- Only a very small number of faint, dim red-orange ember points may be visible between the charcoal pieces.
+- No broad orange glowing bed. No bright orange charcoal surface. No bright yellow cores. No visible flames. No flying sparks.
+- The grill must not become a major light source. Preserve the existing subtle lighting and smoke from the starting image.
+- Smoke remains thin and continuous. Do not increase smoke density to compensate for reduced ember brightness.
+3. KI — EXACT INITIAL POSITION LOCK
+- At t=0, Ki must occupy exactly the same screen position, apparent size, and road location as in the starting image.
+- Do not move Ki toward the warung before the first frame. Do not reposition him to the doorway or closer to the grill at the start.
+- After the first frame, Ki walks continuously toward the grill along the already established path, moving steadily to the left and becoming slightly larger as he approaches.
+B02 — SCREEN-DIRECTION AND DESTINATION LOCK
+- The movement destination is Pak Darma and Bu Rini at the grill on the LEFT side of the frame. Ki Sasmita must approach them.
+- Starting from his exact position in the supplied FCI, Ki walks diagonally toward the LEFT side of the screen, toward Pak Darma and Bu Rini at the foreground grill.
+- His screen position must move progressively closer to Pak Darma and Bu Rini in every successive moment. The distance between Ki and the two characters must visibly decrease throughout the shot.
+- Fixed spatial references: Pak Darma and Bu Rini remain at the LEFT foreground grill. Ki starts on the central background road. Ki's destination is the LEFT foreground grill beside Pak Darma and Bu Rini. The warung structure on the RIGHT is not Ki's destination.
+- Do not send Ki toward the RIGHT side of the screen, toward the warung counter, or away from Pak Darma and Bu Rini.
+- No direction reversal: Ki must not change direction, turn back, walk toward the warung, or move farther away from Pak Darma and Bu Rini.
+- No new props: Preserve the exact contents and arrangement of the starting image. The foreground grill contains charcoal and the existing dim embers only. Do not add satay skewers, meat, sticks, utensils, plates, or any new object to the grill. Satay skewers visible at the warung serving counter must remain at that counter and must never appear on the foreground grill.
+- Preserve the original static camera, character identities, fan, closed book, grill structure, embers, smoke, and all background elements.
+FIRST FRAME — SOURCE IMAGE MATCH LOCK
+- The very first output frame at t=0 must reproduce the supplied starting image exactly in composition, framing, object placement, and character placement.
+- Do not translate, reposition, resize, crop, or recompose Ki before the first frame. His initial screen position and size must match the starting image exactly.
+- The animation begins from that exact initial state. Ki may start walking only after the first frame.
+- Do not create a new starting pose or a different initial position.
+4. GLOBAL STARTING-IMAGE PRESERVATION
+- The supplied FCI is the visual authority for all character designs, character positions, props, environment, and lighting.
+- Do not reconstruct or reinterpret any locked visual element.
+- No new character details. No new props. No hairstyle transfer. No facial-detail additions. No changes to the grill.
+- If an element is already visible in the starting image, preserve that exact element rather than generating a new interpretation of it.
+
+CAMERA LOCK: The camera is completely static for the entire clip. Keep the exact same camera position, framing, perspective, and composition from the first frame to the last frame. No pan, no tilt, no zoom, no push-in, no tracking, no shake, and no drift. (The slow tracking backward for this beat will be added in the editor, not by the generator.)
+
+CHARACTERS:
+• Ki Sasmita (elderly male stickman character, plain black shirt with a normal collar and black trousers, no hood, no robe, no cloak; plain white ball head with no hair; same two small black dot eyes and simple mouth as in the starting image; do not add eyebrows, a nose, eyelashes, hair, or any extra facial details): he walks continuously and slowly from the central background road diagonally toward the LEFT side of the screen, toward Pak Darma and Bu Rini at the foreground grill on the LEFT — he does NOT pass through any table or bench, and he does NOT walk toward the warung structure on the RIGHT. He takes about 6 slow, regular steps at about 0.9 metres per second, covering about 3.5 metres in total, with both feet alternating on the ground, never floating or gliding. His hands stay relaxed at his sides; he makes no threatening gestures. His expression is calm and cold, his gaze straight ahead toward Pak Darma and Bu Rini at the grill — he does not smile broadly. The existing subtle warm light from the grill may softly illuminate the front of Ki's black clothes and face, without increasing ember brightness or turning the grill into a strong light source; his plain white spherical head and simple stickman facial design become visible. The background road stays dark.
+• Pak Darma (round white head, worn cream shirt, brown apron, dark sarong, standing behind the charcoal grill on the left; same two small black dot eyes and simple mouth as in the starting image; do not remove the eyes or mouth; do not add eyebrows, a nose, eyelashes, hair, or any extra facial details): he stays behind the grill and watches Ki approach. His expression is mildly surprised and growing curious. His right hand keeps holding the round flat bamboo fan LOW at his side — he does not lift, swing, or wave the fan; there is no fanning motion at all. His mouth stays still throughout the entire clip; he does not speak in this beat.
+• Bu Rini (dark green blouse, long skirt; preserve her existing black hair bun exactly as shown in the starting image — do not add any extra hair, hairstyles, or hair accessories; same round white head, two small black dot eyes, simple mouth as in the starting image; do not add eyebrows, a nose, eyelashes, or any extra facial details): she stays at Pak Darma's right side, watching Ki approach. Her expression is wary and slightly tense. She holds exactly ONE closed brown hardcover debt book with BOTH hands the whole time. The book stays CLOSED; she does not open it or flip any page. Her mouth stays still throughout the entire clip; she does not speak in this beat.
+
+ENVIRONMENTAL MOTION:
+• Thin smoke rises slowly from the charcoal grill at the lower left. The smoke must remain thin and must not become a dense plume.
+• The grill contains only small, dim red-orange charcoal embers at the bottom. The dim embers pulse extremely subtly. **Do not generate visible flame tongues, fire jets, large glowing orange areas, flying sparks, or an expanding fire. The starting image shows dim embers only — keep it that way.** The wooden rear panel behind the grill must remain dark brown throughout.
+• The fog drifts extremely slowly. The moon stays fixed. All other lighting remains steady.
+• The cashier on the right, the tables and benches, the wooden wall, and the empty signboard stay completely still.
+
+No other people, customers, silhouettes, animals, vehicles, additional buildings, new lights, new objects, red eyes, or supernatural effects. No physical contact between any characters. Ki Sasmita must look like an ordinary elderly male stickman character, not a supernatural creature.
+
+Preserve the original composition and the exact placement of all existing objects. The fan must stay in Pak Darma's right hand in every frame. The book must stay closed in Bu Rini's hands in every frame.
+
+Silent video. No generated audio, dialogue, narration, text, subtitles, logos, or watermarks.
