@@ -1,0 +1,71 @@
+Animate this exact starting image into a 3-second silent 16:9 cinematic 3D animation.
+
+FIRST FRAME MATCH LOCK — HIGHEST PRIORITY
+The supplied FCI B03 v1.2 image is the exact visual starting frame and the absolute composition reference for this entire shot.
+At frame 0, reproduce the supplied image exactly. Do not reinterpret, redesign, reconstruct, or establish a different camera composition.
+Preserve the exact original:
+- Medium Shot framing and camera angle.
+- Character scale, head sizes, body proportions, and screen positions.
+- Relative distances and spatial relationships between Pak Darma, Ki Sasmita, and Bu Rini.
+- The exact position and visible shape of the rectangular wooden charcoal grill.
+- The exact position of the stall counter, tables, benches, and background elements.
+- The original lighting balance, color temperature, and nighttime atmosphere.
+Pak Darma and Ki Sasmita must remain in their exact FCI positions in the foreground, facing each other beside the grill. Bu Rini must remain slightly behind them, near Pak Darma, holding the same open book. Do not move Bu Rini to the far-right cashier counter.
+The first generated frame must visually match the supplied FCI. Do not begin with a wider shot, a full-body shot, a different camera angle, or a rearranged version of the scene.
+Preserve this composition throughout the entire clip. Only the explicitly intended character action may change. All other objects, positions, proportions, and spatial relationships remain fixed.
+
+MEDIUM SHOT AND STATIC CAMERA LOCK
+Maintain the exact Medium Shot composition from FCI B03 v1.2 for the entire clip.
+Do not widen the shot. Do not reveal the characters' full bodies or full legs. Preserve the original FCI crop, character scale, and head size.
+The camera is completely locked on a fixed tripod.
+ABSOLUTELY NO:
+- Camera pull-back or dolly-out.
+- Zoom-out or zoom-in.
+- Camera push-in.
+- Pan or tilt.
+- Reframing or recentering.
+- Lens or focal-length change.
+- Camera shake or drift.
+- Automatic composition adjustment.
+Background landmarks, character head sizes, grill dimensions, and all fixed environmental objects must remain stationary in screen space.
+The camera must not move during the first frame, during the character action, or at the end of the clip.
+This is a static shot, not a tracking shot and not a cinematic camera move.
+
+GRILL BOX LOCK — ABSOLUTE OBJECT PRESERVATION
+The grill is the exact same rectangular wooden charcoal grill shown in the supplied FCI B03 v1.2 image.
+It is a fixed, box-shaped wooden grill. Preserve its original rectangular geometry, straight edges, proportions, construction, material appearance, and exact screen position.
+The grill must already be present in its correct position in the very first frame and must remain the same object throughout the entire 3-second shot.
+DO NOT replace, transform, reinterpret, or redesign the grill.
+ABSOLUTELY NOT:
+- No round grill.
+- No circular metal bowl.
+- No large metal basin.
+- No spherical or curved cooking container.
+- No replacement grill.
+- No additional foreground brazier.
+- No new cooking equipment.
+The charcoal inside the grill produces only very dim, low-intensity embers. The ember glow is subtle and restrained, matching the original FCI lighting.
+No bright red fire, no visible flames, no intense orange glow, and no red light spilling onto the characters' faces or clothing.
+The grill must not create a new red key light. Preserve the original cool nighttime illumination and the FCI's existing lighting balance.
+Do not move, enlarge, shrink, rotate, or alter the grill at any point during the shot.
+
+ABSOLUTE FACE IDENTITY LOCK — ALL THREE CHARACTERS
+PAK DARMA: Pak Darma has a perfectly plain, smooth, white spherical head. His facial design consists of exactly two small black dot eyes and one simple black mouth. Absolutely no eyebrows, eyebrow lines, dark marks above the eyes, hair, hairstyle, eyelashes, nose, or additional facial details. This applies at every head angle and during every expression.
+KI SASMITA: Ki Sasmita has a perfectly plain, smooth, white spherical head. His facial design consists of exactly two small black dot eyes and one simple black mouth. Absolutely no eyebrows, eyebrow lines, dark marks above the eyes, hair, hairstyle, eyelashes, nose, or additional facial details. Do not add wrinkles or realistic human facial features.
+BU RINI: Bu Rini has a smooth, simple white spherical head with exactly two small black dot eyes and one simple black mouth. Absolutely no eyebrows, eyebrow lines, eyelashes, nose, or additional facial details. Preserve her original black hair tied in one neat bun. Do not change the bun into loose hair, a different hairstyle, or a different hair shape.
+All three characters must retain their original FCI facial designs throughout every frame. Do not embellish, reinterpret, or humanize their faces. Expressions must be communicated only through the simple mouth shape and body posture.
+
+CHARACTERS:
+• Ki Sasmita (elderly male stickman character, plain black shirt with a normal collar and black trousers, no hood, no robe, no cloak): he has STOPPED exactly in front of the grill, about two steps from Pak Darma, and he stands completely still facing Pak Darma for the entire clip. He does not walk, shift position, or change his stance after stopping. His hands stay relaxed at his sides; he makes no threatening gestures. He does not touch the grill or the embers. His expression is cold and calm — he does not smile, he does not threaten with any gesture. His eyes stay on Pak Darma. His mouth stays still throughout the entire clip; he does not speak in this beat.
+• Pak Darma (worn cream shirt, brown apron, dark sarong, standing behind the charcoal grill on the left): he stands still behind the grill, watching Ki. His expression is curious, slightly confused, and still polite. His right hand keeps holding the round flat bamboo fan LOW at his side — the fan stays in his hand, partly visible at the bottom edge as in the starting image; do not bring it fully into frame and do not remove it. He does not lift, swing, or wave the fan; there is no fanning motion at all. His mouth stays still throughout the entire clip; he does not speak in this beat.
+• Bu Rini (dark green blouse, long skirt): she stays at the right side, slightly behind, watching Ki. Her expression is suspicious. She does not approach Ki and does not move closer. She holds exactly ONE OPEN book with BOTH hands the whole time — the book is OPEN as in the starting image; it stays open, she does not close it, and there is no second book. Her mouth stays still throughout the entire clip; she does not speak in this beat.
+
+ENVIRONMENTAL MOTION:
+• Thin smoke rises slowly from the grill, partly visible at the lower left. The smoke must remain thin and must not become a dense plume.
+• The fog drifts extremely slowly. The moon stays fixed. All other lighting remains steady, exactly as in the starting image. His cold gaze must read without any glowing-eye effect.
+
+No other people, customers, silhouettes, animals, vehicles, additional buildings, new lights, new objects, red eyes, or supernatural effects. No shadows of any watcher. No physical contact between any characters.
+
+Preserve the original composition and the exact placement of all existing objects. Keep the Medium Shot framing exactly as in the starting image (waist up, bottom edge at mid-thigh) — do not widen the framing to show the knees or full legs. The fan must stay in Pak Darma's right hand in every frame. The book stays open in Bu Rini's hands in every frame.
+
+Silent video. No generated audio, dialogue, narration, text, subtitles, logos, or watermarks.
