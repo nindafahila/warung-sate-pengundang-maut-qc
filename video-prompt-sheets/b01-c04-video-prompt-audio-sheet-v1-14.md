@@ -1,5 +1,5 @@
 # B01 — C04 KI SASMITA DATANG
-## Video Prompt + Audio Sheet v1.13
+## Video Prompt + Audio Sheet v1.14
 
 **Klip:** B01-C04 — Ki Sasmita Datang
 **Durasi:** 10 detik (0–10 dtk), 3 beat, pembagian 3+4+3
@@ -325,7 +325,7 @@
 > CHARACTERS:
 > • Ki Sasmita (elderly male stickman character, plain black shirt with a normal collar and black trousers, no hood, no robe, no cloak): he has STOPPED exactly in front of the grill, about two steps from Pak Darma, and he stands completely still facing Pak Darma for the entire clip. He does not walk, shift position, or change his stance after stopping. His hands stay relaxed at his sides; he makes no threatening gestures. He does not touch the grill or the embers. His expression is cold and calm — he does not smile, he does not threaten with any gesture. His eyes stay on Pak Darma. His mouth stays still throughout the entire clip; he does not speak in this beat.
 > • Pak Darma (worn cream shirt, brown apron, dark sarong, standing behind the charcoal grill on the left): he stands still behind the grill, watching Ki. His expression is curious, slightly confused, and still polite. His right hand keeps holding the round flat bamboo fan LOW at his side — the fan stays in his hand, partly visible at the bottom edge as in the starting image; do not bring it fully into frame and do not remove it. He does not lift, swing, or wave the fan; there is no fanning motion at all. His mouth stays still throughout the entire clip; he does not speak in this beat.
-> • Bu Rini (dark green blouse, long skirt): she stays at the right side, slightly behind, watching Ki. Her expression is suspicious. She does not approach Ki and does not move closer. She holds exactly ONE OPEN book with BOTH hands the whole time — the book is OPEN as in the starting image; it stays open, she does not close it, and there is no second book. Her mouth stays still throughout the entire clip; she does not speak in this beat.
+> • Bu Rini (dark green blouse, long skirt): She remains in her exact FCI position on the right side of the composition, slightly behind and near Pak Darma — not at the far-right cashier counter. She watches Ki. Her position and distance relative to Pak Darma remain unchanged throughout the clip. Her expression is suspicious. She does not approach Ki and does not move closer. She holds exactly ONE OPEN book with BOTH hands the whole time — the book is OPEN as in the starting image; it stays open, she does not close it, and there is no second book. Her mouth stays still throughout the entire clip; she does not speak in this beat.
 >
 > ENVIRONMENTAL MOTION:
 > • Thin smoke rises slowly from the grill, partly visible at the lower left. The smoke must remain thin and must not become a dense plume.
@@ -470,7 +470,7 @@
 - [ ] Framing akhir tetap Medium Shot (pinggang ke atas, tepi bawah pertengahan paha): kepala Ki + Pak Darma UTUH (tidak terpotong, headroom Pak Darma tersisa ≈17,1% dari 20,1%); Bu Rini + buku tetap terlihat.
 - [ ] Kipas TETAP TERLIHAT UTUH di frame akhir push-in (busur anyaman jelas di tepi bawah, bukan hanya satu garis kecil) — hard gate: bila kipas hilang, kurangi magnitudo push-in (mis. 102%), jangan regenerate.
 - [ ] Mulut SEMUA karakter DIAM sepanjang beat (tidak ada dialog).
-- [ ] Cahaya oranye panggangan menyinari bagian bawah kepala Ki; bagian atas kepala + pakaian tetap menerima cahaya malam biru; tatapan dingin terbaca TANPA efek mata bercahaya.
+- [ ] Pencahayaan wajah dan pakaian mengikuti FCI B03 v1.2: tidak ada cahaya merah/oranye baru dari panggangan yang menyinari kepala atau pakaian Ki. Bara tetap sangat redup dan tidak menciptakan key light baru. Cahaya malam biru dan keseimbangan pencahayaan asli tetap dipertahankan.
 - [ ] Bara berdenyut redup; panel belakang panggangan tetap gelap; asap tipis naik.
 - [ ] Tidak ada karakter, kendaraan, lampu baru, atau objek baru yang muncul.
 - [ ] Cut 7,0 dtk dari B02 mulus sebagai pergantian shot: keadaan karakter cocok (Ki ~2,5 m sedang berjalan → Ki BERHENTI ~2 langkah dari Pak Darma; Pak Darma tetap berdiri diam di belakang panggangan, kipas bambu tetap dipegang tangan kanan, rendah di sisi tubuh, tanpa gerakan kipasan; Bu Rini kanan agak ke belakang + satu buku di kedua sisi cut).
